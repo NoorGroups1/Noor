@@ -1,0 +1,436 @@
+/* ===== Thmanyah Serif Display ===== */
+
+@font-face {
+    font-family: "Thmanyah";
+    src: url("fonts/thmanyahserifdisplay-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Thmanyah";
+    src: url("fonts/thmanyahserifdisplay-Regular.woff2") format("woff2");
+    font-weight: 400;
+     font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Thmanyah";
+    src: url("fonts/thmanyahserifdisplay-Medium.woff2") format("woff2");
+    font-weight: 500;
+     font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Thmanyah";
+    src: url("fonts/thmanyahserifdisplay-Bold.woff2") format("woff2");
+    font-weight: 700;
+     font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Thmanyah";
+    src: url("fonts/thmanyahserifdisplay-Black.woff2") format("woff2");
+    font-weight: 900;
+     font-style: normal;
+    font-display: swap;
+}
+body{
+    direction:rtl;
+    font-family:"Thmanyah",sans-serif;
+    background:#f5f8f7;
+    color:#1f2937;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* يمنع أي تسريب أو فراغ أبيض جانبي نهائياً */
+}
+
+a{
+    text-decoration:none;
+}
+
+img{
+    max-width:100%;
+    height: auto;
+    display:block;
+}
+
+/* Header */
+
+header{
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    box-shadow:0 4px 18px rgba(0,0,0,.06);
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-sizing: border-box;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:70px;
+}
+
+.logo h2{
+    font-family:"Thmanyah" ,serif;
+    font-size:34px;
+    font-weight:900;
+    color:#0d8a61;
+    margin: 0;
+}
+
+.logo span{
+    font-family:"Thmanyah";
+    font-size:15px;
+    font-weight:400;
+    color:#777;
+}
+
+.login-btn{
+    background:#0d8a61;
+    color:white;
+    padding:12px 28px;
+    border-radius:40px;
+    transition:.3s;
+    font-weight:700;
+}
+
+/* Hero */
+
+.hero{
+    width:84%;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.hero h1{
+    font-family:"Thmanyah" , serif;
+    font-size:58px;
+    font-weight:900;
+    color:#0d8a61;
+    line-height:1.4;
+    margin-bottom:18px;
+}
+
+.hero p{
+    font-family:"Thmanyah";
+    font-size:19px;
+    font-weight:400;
+    color:#666;
+    line-height:2.1;
+}
+
+.hero-image img{
+    border-radius:24px;
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+}
+
+.features{
+    display:flex;
+    gap:18px;
+    margin-top:35px;
+    flex-wrap:wrap;
+}
+
+.features div{
+    background:white;
+    padding:16px 24px;
+    border-radius:15px;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+    font-weight:700;
+    box-sizing: border-box;
+}
+
+.features i{
+    color:#0d8a61;
+    margin-left:8px;
+}
+
+/* Search */
+
+.search-box{
+    width:84%;
+    margin:auto;
+    position:relative;
+    box-sizing: border-box;
+}
+
+.search-box input{
+    width:100%;
+    padding:18px 60px;
+    border:none;
+    outline:none;
+    border-radius:60px;
+    font-size:18px;
+    font-family:"Thmanyah";
+    background:white;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    box-sizing: border-box;
+}
+.search-box i{
+    position:absolute;
+    right:25px;
+    top:21px;
+    color:#0d8a61;
+    font-size:20px;
+}
+
+/* Cards */
+
+.cards{
+    width:84%;
+    margin:55px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:28px;
+}
+
+.card{
+    background:white;
+    border-radius:22px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 10px 28px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.card img{
+    width:90px;
+    height:90px;
+    object-fit:contain;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+.card h3{
+    font-family:"Thmanyah";
+    font-size:28px;
+    font-weight:700;
+    color:#0d8a61;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-family:"Thmanyah";
+    font-size:16px;
+    font-weight:400;
+    color:#777;
+    line-height:1.9;
+}
+/* Footer */
+
+footer{
+    background:#0d8a61;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+    font-size:15px;
+    margin-top:50px;
+}
+
+/* Scroll */
+
+html{
+    scroll-behavior:smooth;
+}
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#0d8a61;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#eef3f2;
+}
+
+/* Animation */
+
+.card,
+.features div,
+.login-btn,
+.hero-image img{
+    transition:.35s ease;
+}
+
+.search-box input:focus{
+    box-shadow:0 0 0 4px rgba(13,138,97,.15);
+}
+
+/* ======================================================= */
+/* حصر تأثيرات الـ Hover للابتوب فقط لمنع تعليق نقرة الجوال */
+/* ======================================================= */
+@media (hover: hover) {
+    .login-btn:hover{
+        background:#0a6b4c;
+        transform:translateY(-2px);
+    }
+
+    .card:hover{
+        transform:translateY(-12px);
+        box-shadow:0 18px 35px rgba(0,0,0,.15);
+    }
+
+    .hero-image img:hover{
+        transform:scale(1.03);
+    }
+
+    .features div:hover{
+        transform:translateY(-5px);
+        background:#0d8a61;
+        color:#fff;
+    }
+
+    .features div:hover i{
+        color:#fff;
+    }
+}
+
+/* تأثير تفاعلي خفيف عند النقر الفعلي في الجوال بدل الهوفر المعلق */
+@media (hover: none) {
+    .card:active {
+        background: #f0f7f4;
+    }
+    .features div:active {
+        background: #e6f2ee;
+    }
+}
+
+/* Mobile & Tablet */
+
+@media(max-width:992px){
+
+.hero{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.features{
+justify-content:center;
+}
+
+header{
+padding:15px 5%;
+}
+
+.cards{
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+
+}
+
+@media(max-width:768px){
+
+.logo img{
+width:55px;
+}
+
+.logo h2{
+font-size:24px;
+}
+
+.login-btn{
+padding:10px 18px;
+font-size:14px;
+}
+
+.hero{
+width:90%;
+}
+
+.cards{
+width:90%;
+}
+
+.search-box{
+width:90%;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+}
+
+@media(max-width:500px){
+
+header{
+flex-direction:column;
+gap:15px;
+padding: 20px;
+text-align: center;
+}
+
+.logo{
+flex-direction:column;
+gap: 8px;
+}
+
+.logo h2 {
+font-size: 26px;
+}
+
+.hero h1{
+font-size:28px;
+}
+
+.card{
+padding:25px;
+}
+
+.card img{
+width:75px;
+height:75px;
+}
+
+/* تعديل أزرار الميزات لتصبح متناسقة وعريضة بالكامل داخل الجوال */
+.features{
+flex-direction:column;
+width: 100%;
+gap: 12px;
+}
+
+.features div {
+width: 100%;
+text-align: center;
+padding: 14px;
+}
+
+.search-box input {
+padding: 15px 50px 15px 20px; 
+font-size: 16px;
+}
+
+.search-box i {
+right: 20px;
+top: 18px;
+}
+
+}
